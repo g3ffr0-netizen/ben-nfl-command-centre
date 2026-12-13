@@ -1,0 +1,286 @@
+schedule_date,schedule_season,schedule_week,schedule_playoff,team_home,score_home,score_away,team_away,team_favorite_id,spread_favorite,over_under_line,stadium,stadium_neutral,weather_temperature,weather_wind_mph,weather_humidity,weather_detail
+2025-09-04,2025,1,False,Philadelphia Eagles,24,20,Dallas Cowboys,PHI,-8.5,47.5,Lincoln Financial Field,False,75.0,11.0,66,
+2025-09-05,2025,1,False,Los Angeles Chargers,27,21,Kansas City Chiefs,KC,-3.0,46.5,Corinthians Arena,True,62.0,7.0,80,
+2025-09-07,2025,1,False,Atlanta Falcons,20,23,Tampa Bay Buccaneers,ATL,-1.0,47,Mercedes-Benz Stadium,False,72.0,0.0,,indoor
+2025-09-07,2025,1,False,Buffalo Bills,41,40,Baltimore Ravens,BAL,-1.5,50.5,Highmark Stadium,False,58.0,8.0,61,
+2025-09-07,2025,1,False,Cleveland Browns,16,17,Cincinnati Bengals,CIN,-5.0,48,Huntington Bank Field,False,63.0,10.0,49,
+2025-09-07,2025,1,False,Denver Broncos,20,12,Tennessee Titans,DEN,-9.0,42.5,Empower Field at Mile High,False,84.0,6.0,24,
+2025-09-07,2025,1,False,Green Bay Packers,27,13,Detroit Lions,GB,-1.0,47,Lambeau Field,False,60.0,5.0,76,
+2025-09-07,2025,1,False,Indianapolis Colts,33,8,Miami Dolphins,PICK,0.0,46.5,Lucas Oil Stadium,False,72.0,0.0,,indoor
+2025-09-07,2025,1,False,Jacksonville Jaguars,26,10,Carolina Panthers,JAX,-3.5,46.5,TIAA Bank Field,False,85.0,3.0,71,
+2025-09-07,2025,1,False,Los Angeles Rams,14,9,Houston Texans,LAR,-3.0,43.5,SoFi Stadium,False,72.0,0.0,,indoor
+2025-09-07,2025,1,False,New England Patriots,13,20,Las Vegas Raiders,NE,-2.5,44,Gillette Stadium,False,62.0,4.0,86,rain
+2025-09-07,2025,1,False,New Orleans Saints,13,20,Arizona Cardinals,ARI,-6.5,43.5,Caesars Superdome,False,72.0,0.0,,indoor
+2025-09-07,2025,1,False,New York Jets,32,34,Pittsburgh Steelers,PIT,-2.5,38,MetLife Stadium,False,67.0,3.0,79,rain
+2025-09-07,2025,1,False,Seattle Seahawks,13,17,San Francisco 49ers,SF,-2.0,43,Lumen Field,False,67.0,6.0,83,
+2025-09-07,2025,1,False,Washington Commanders,21,6,New York Giants,WAS,-6.0,45.5,Northwest Stadium,False,68.0,5.0,68,
+2025-09-08,2025,1,False,Chicago Bears,24,27,Minnesota Vikings,MIN,-1.5,43.5,Soldier Field,False,68.0,6.0,38,
+2025-09-11,2025,2,False,Green Bay Packers,27,18,Washington Commanders,GB,-3.5,48,Lambeau Field,False,65.0,7.0,78,
+2025-09-14,2025,2,False,Arizona Cardinals,27,22,Carolina Panthers,ARI,-7.0,44.5,State Farm Stadium,False,72.0,0.0,,indoor
+2025-09-14,2025,2,False,Baltimore Ravens,41,17,Cleveland Browns,BAL,-11.5,45,M&T Bank Stadium,False,75.0,4.0,65,
+2025-09-14,2025,2,False,Cincinnati Bengals,31,27,Jacksonville Jaguars,CIN,-3.0,49,Paycor Stadium,False,85.0,3.0,37,
+2025-09-14,2025,2,False,Dallas Cowboys,40,37,New York Giants,DAL,-5.5,44.5,AT&T Stadium,False,72.0,0.0,,indoor
+2025-09-14,2025,2,False,Detroit Lions,52,21,Chicago Bears,DET,-6.5,46.5,Ford Field,False,72.0,0.0,,indoor
+2025-09-14,2025,2,False,Indianapolis Colts,29,28,Denver Broncos,DEN,-1.0,43.5,Lucas Oil Stadium,False,72.0,0.0,,indoor
+2025-09-14,2025,2,False,Kansas City Chiefs,17,20,Philadelphia Eagles,PHI,-1.0,47,GEHA Field at Arrowhead Stadium,False,88.0,12.0,46,
+2025-09-14,2025,2,False,Miami Dolphins,27,33,New England Patriots,MIA,-2.0,43,Hard Rock Stadium,False,89.0,4.0,56,
+2025-09-14,2025,2,False,Minnesota Vikings,6,22,Atlanta Falcons,MIN,-3.0,44.5,U.S. Bank Stadium,False,72.0,0.0,,indoor
+2025-09-14,2025,2,False,New Orleans Saints,21,26,San Francisco 49ers,SF,-3.0,40.5,Caesars Superdome,False,72.0,0.0,,indoor
+2025-09-14,2025,2,False,New York Jets,10,30,Buffalo Bills,BUF,-6.0,47.5,MetLife Stadium,False,80.0,3.0,49,
+2025-09-14,2025,2,False,Pittsburgh Steelers,17,31,Seattle Seahawks,PIT,-3.0,40,Acrisure Stadium,False,79.0,5.0,46,
+2025-09-14,2025,2,False,Tennessee Titans,19,33,Los Angeles Rams,LAR,-5.5,41.5,Nissan Stadium,False,83.0,3.0,46,
+2025-09-15,2025,2,False,Houston Texans,19,20,Tampa Bay Buccaneers,HOU,-2.5,42.5,NRG Stadium,False,72.0,0.0,,indoor
+2025-09-15,2025,2,False,Las Vegas Raiders,9,20,Los Angeles Chargers,LAC,-3.5,46.5,Allegiant Stadium,False,72.0,0.0,,indoor
+2025-09-18,2025,3,False,Buffalo Bills,31,21,Miami Dolphins,BUF,-12.0,50,Highmark Stadium,False,68.0,7.0,71,
+2025-09-21,2025,3,False,Carolina Panthers,30,0,Atlanta Falcons,ATL,-4.5,44,Bank of America Stadium,False,83.0,5.0,51,
+2025-09-21,2025,3,False,Chicago Bears,31,14,Dallas Cowboys,DAL,-1.0,50,Soldier Field,False,82.0,4.0,48,
+2025-09-21,2025,3,False,Cleveland Browns,13,10,Green Bay Packers,GB,-7.5,41,Huntington Bank Field,False,79.0,10.0,53,
+2025-09-21,2025,3,False,Jacksonville Jaguars,17,10,Houston Texans,JAX,-1.0,43.5,TIAA Bank Field,False,85.0,11.0,59,
+2025-09-21,2025,3,False,Los Angeles Chargers,23,20,Denver Broncos,LAC,-3.0,43.5,SoFi Stadium,False,72.0,0.0,,indoor
+2025-09-21,2025,3,False,Minnesota Vikings,48,10,Cincinnati Bengals,MIN,-3.0,41.5,U.S. Bank Stadium,False,72.0,0.0,,indoor
+2025-09-21,2025,3,False,New England Patriots,14,21,Pittsburgh Steelers,PIT,-1.5,44.5,Gillette Stadium,False,66.0,5.0,54,
+2025-09-21,2025,3,False,New York Giants,9,22,Kansas City Chiefs,KC,-6.0,44.5,MetLife Stadium,False,65.0,5.0,56,
+2025-09-21,2025,3,False,Philadelphia Eagles,33,26,Los Angeles Rams,PHI,-3.0,44.5,Lincoln Financial Field,False,73.0,9.0,47,
+2025-09-21,2025,3,False,San Francisco 49ers,16,15,Arizona Cardinals,SF,-2.0,45.5,Levi's Stadium,False,72.0,7.0,65,
+2025-09-21,2025,3,False,Seattle Seahawks,44,13,New Orleans Saints,SEA,-7.0,41.5,Lumen Field,False,63.0,3.0,84,
+2025-09-21,2025,3,False,Tampa Bay Buccaneers,29,27,New York Jets,TB,-6.5,43,Raymond James Stadium,False,88.0,5.0,55,
+2025-09-21,2025,3,False,Tennessee Titans,20,41,Indianapolis Colts,IND,-4.5,43.5,Nissan Stadium,False,84.0,8.0,49,
+2025-09-21,2025,3,False,Washington Commanders,41,24,Las Vegas Raiders,WAS,-3.0,43.5,Northwest Stadium,False,72.0,6.0,72,
+2025-09-22,2025,3,False,Baltimore Ravens,30,38,Detroit Lions,BAL,-4.0,53,M&T Bank Stadium,False,74.0,7.0,64,
+2025-09-25,2025,4,False,Arizona Cardinals,20,23,Seattle Seahawks,SEA,-1.5,43,State Farm Stadium,False,72.0,0.0,,indoor
+2025-09-28,2025,4,False,Atlanta Falcons,34,27,Washington Commanders,ATL,-1.5,43.5,Mercedes-Benz Stadium,False,72.0,0.0,,indoor
+2025-09-28,2025,4,False,Buffalo Bills,31,19,New Orleans Saints,BUF,-15.5,47.5,Highmark Stadium,False,73.0,7.0,56,
+2025-09-28,2025,4,False,Dallas Cowboys,40,40,Green Bay Packers,GB,-6.5,46.5,AT&T Stadium,False,72.0,0.0,,indoor
+2025-09-28,2025,4,False,Detroit Lions,34,10,Cleveland Browns,DET,-10.0,44,Ford Field,False,72.0,0.0,,indoor
+2025-09-28,2025,4,False,Houston Texans,26,0,Tennessee Titans,HOU,-7.0,39.5,NRG Stadium,False,72.0,0.0,,indoor
+2025-09-28,2025,4,False,Kansas City Chiefs,37,20,Baltimore Ravens,BAL,-2.5,48.5,GEHA Field at Arrowhead Stadium,False,89.0,10.0,38,
+2025-09-28,2025,4,False,Las Vegas Raiders,24,25,Chicago Bears,PICK,0.0,47.5,Allegiant Stadium,False,72.0,0.0,,indoor
+2025-09-28,2025,4,False,Los Angeles Rams,27,20,Indianapolis Colts,LAR,-3.5,49.5,SoFi Stadium,False,72.0,0.0,,indoor
+2025-09-28,2025,4,False,New England Patriots,42,13,Carolina Panthers,NE,-5.0,43,Gillette Stadium,False,76.0,7.0,70,
+2025-09-28,2025,4,False,New York Giants,21,18,Los Angeles Chargers,LAC,-6.5,43.5,MetLife Stadium,False,81.0,4.0,53,
+2025-09-28,2025,4,False,Pittsburgh Steelers,24,21,Minnesota Vikings,MIN,-2.5,41,Croke Park,True,61.0,5.0,70,
+2025-09-28,2025,4,False,San Francisco 49ers,21,26,Jacksonville Jaguars,SF,-3.5,46,Levi's Stadium,False,72.0,7.0,72,
+2025-09-28,2025,4,False,Tampa Bay Buccaneers,25,31,Philadelphia Eagles,PHI,-3.5,44,Raymond James Stadium,False,88.0,6.0,61,
+2025-09-29,2025,4,False,Denver Broncos,28,3,Cincinnati Bengals,DEN,-7.5,44,Empower Field at Mile High,False,66.0,12.0,55,rain
+2025-09-29,2025,4,False,Miami Dolphins,27,21,New York Jets,MIA,-2.5,44.5,Hard Rock Stadium,False,88.0,17.0,57,
+2025-10-02,2025,5,False,Los Angeles Rams,23,26,San Francisco 49ers,LAR,-9.0,45,SoFi Stadium,False,72.0,0.0,,indoor
+2025-10-05,2025,5,False,Arizona Cardinals,21,22,Tennessee Titans,ARI,-7.5,41,State Farm Stadium,False,72.0,0.0,,indoor
+2025-10-05,2025,5,False,Baltimore Ravens,10,44,Houston Texans,HOU,-1.0,40.5,M&T Bank Stadium,False,78.0,2.0,45,
+2025-10-05,2025,5,False,Buffalo Bills,20,23,New England Patriots,BUF,-9.0,48.5,Highmark Stadium,False,66.0,3.0,58,
+2025-10-05,2025,5,False,Carolina Panthers,27,24,Miami Dolphins,MIA,-1.0,44,Bank of America Stadium,False,77.0,8.0,57,
+2025-10-05,2025,5,False,Cincinnati Bengals,24,37,Detroit Lions,DET,-10.5,49.5,Paycor Stadium,False,84.0,7.0,39,
+2025-10-05,2025,5,False,Cleveland Browns,17,21,Minnesota Vikings,MIN,-3.5,35.5,Tottenham Hotspur Stadium,True,61.0,14.0,48,
+2025-10-05,2025,5,False,Indianapolis Colts,40,6,Las Vegas Raiders,IND,-7.0,48,Lucas Oil Stadium,False,72.0,0.0,,indoor
+2025-10-05,2025,5,False,Los Angeles Chargers,10,27,Washington Commanders,LAC,-3.0,47,SoFi Stadium,False,72.0,0.0,,indoor
+2025-10-05,2025,5,False,New Orleans Saints,26,14,New York Giants,NO,-2.0,42,Caesars Superdome,False,72.0,0.0,,indoor
+2025-10-05,2025,5,False,New York Jets,22,37,Dallas Cowboys,DAL,-1.5,48,MetLife Stadium,False,82.0,3.0,46,
+2025-10-05,2025,5,False,Philadelphia Eagles,17,21,Denver Broncos,PHI,-4.0,43.5,Lincoln Financial Field,False,80.0,6.0,43,
+2025-10-05,2025,5,False,Seattle Seahawks,35,38,Tampa Bay Buccaneers,SEA,-3.5,44.5,Lumen Field,False,61.0,8.0,73,
+2025-10-06,2025,5,False,Jacksonville Jaguars,31,28,Kansas City Chiefs,KC,-3.5,45.5,EverBank Stadium,False,80.0,12.0,79,
+2025-10-09,2025,6,False,New York Giants,34,17,Philadelphia Eagles,PHI,-8.0,40,MetLife Stadium,False,53.0,3.0,31,
+2025-10-12,2025,6,False,Baltimore Ravens,3,17,Los Angeles Rams,LAR,-7.0,44.5,M&T Bank Stadium,False,64.0,15.0,66,rain
+2025-10-12,2025,6,False,Carolina Panthers,30,27,Dallas Cowboys,DAL,-3.0,48.5,Bank of America Stadium,False,68.0,15.0,71,
+2025-10-12,2025,6,False,Green Bay Packers,27,18,Cincinnati Bengals,GB,-14.0,45,Lambeau Field,False,64.0,14.0,56,
+2025-10-12,2025,6,False,Indianapolis Colts,31,27,Arizona Cardinals,IND,-9.5,46.5,Lucas Oil Stadium,False,72.0,0.0,,indoor
+2025-10-12,2025,6,False,Jacksonville Jaguars,12,20,Seattle Seahawks,PICK,0.0,47.5,EverBank Stadium,False,76.0,8.0,59,
+2025-10-12,2025,6,False,Las Vegas Raiders,20,10,Tennessee Titans,LVR,-4.0,42,Allegiant Stadium,False,72.0,0.0,,indoor
+2025-10-12,2025,6,False,Miami Dolphins,27,29,Los Angeles Chargers,LAC,-4.0,43.5,Hard Rock Stadium,False,85.0,4.0,62,
+2025-10-12,2025,6,False,New Orleans Saints,19,25,New England Patriots,NE,-3.5,46,Caesars Superdome,False,72.0,0.0,,indoor
+2025-10-12,2025,6,False,New York Jets,11,13,Denver Broncos,DEN,-7.0,43.5,Tottenham Hotspur Stadium,True,59.0,6.0,69,
+2025-10-12,2025,6,False,Pittsburgh Steelers,23,9,Cleveland Browns,PIT,-6.0,38,Acrisure Stadium,False,64.0,8.0,77,
+2025-10-12,2025,6,False,Tampa Bay Buccaneers,30,19,San Francisco 49ers,TB,-3.0,47,Raymond James Stadium,False,82.0,10.0,49,
+2025-10-13,2025,6,False,Atlanta Falcons,24,14,Buffalo Bills,BUF,-4.0,50,Mercedes-Benz Stadium,False,72.0,0.0,,indoor
+2025-10-13,2025,6,False,Kansas City Chiefs,30,17,Detroit Lions,KC,-2.5,53,GEHA Field at Arrowhead Stadium,False,85.0,13.0,37,
+2025-10-14,2025,6,False,Washington Commanders,24,25,Chicago Bears,WAS,-5.5,49.5,Northwest Stadium,False,59.0,12.0,82,
+2025-10-17,2025,7,False,Cincinnati Bengals,33,31,Pittsburgh Steelers,PIT,-5.5,44.5,Paycor Stadium,False,60.0,5.0,74,
+2025-10-19,2025,7,False,Arizona Cardinals,23,27,Green Bay Packers,GB,-7.0,44.5,State Farm Stadium,False,72.0,0.0,,indoor
+2025-10-19,2025,7,False,Chicago Bears,26,14,New Orleans Saints,CHI,-4.0,45.5,Soldier Field,False,49.0,8.0,87,
+2025-10-19,2025,7,False,Cleveland Browns,31,6,Miami Dolphins,CLE,-2.5,35.5,Huntington Bank Field,False,65.0,17.0,85,rain
+2025-10-19,2025,7,False,Dallas Cowboys,44,22,Washington Commanders,DAL,-1.0,54,AT&T Stadium,False,72.0,0.0,,indoor
+2025-10-19,2025,7,False,Denver Broncos,33,32,New York Giants,DEN,-7.5,40.5,Empower Field at Mile High,False,72.0,3.0,17,
+2025-10-19,2025,7,False,Jacksonville Jaguars,7,35,Los Angeles Rams,LAR,-3.0,44,Wembley Stadium,True,59.0,9.0,95,rain
+2025-10-19,2025,7,False,Kansas City Chiefs,31,0,Las Vegas Raiders,KC,-12.0,45.5,GEHA Field at Arrowhead Stadium,False,57.0,9.0,41,
+2025-10-19,2025,7,False,Los Angeles Chargers,24,38,Indianapolis Colts,LAC,-3.0,44,SoFi Stadium,False,72.0,0.0,,indoor
+2025-10-19,2025,7,False,Minnesota Vikings,22,28,Philadelphia Eagles,PHI,-1.5,44,U.S. Bank Stadium,False,72.0,0.0,,indoor
+2025-10-19,2025,7,False,New York Jets,6,13,Carolina Panthers,CAR,-1.0,41,MetLife Stadium,False,71.0,13.0,70,
+2025-10-19,2025,7,False,Tennessee Titans,13,31,New England Patriots,NE,-7.0,42,Nissan Stadium,False,60.0,18.0,78,
+2025-10-20,2025,7,False,Detroit Lions,24,9,Tampa Bay Buccaneers,DET,-6.0,53,Ford Field,False,72.0,0.0,,indoor
+2025-10-20,2025,7,False,San Francisco 49ers,20,10,Atlanta Falcons,SF,-2.0,47,Levi's Stadium,False,74.0,5.0,49,
+2025-10-21,2025,7,False,Seattle Seahawks,27,19,Houston Texans,SEA,-3.0,41,Lumen Field,False,56.0,5.0,54,
+2025-10-24,2025,8,False,Los Angeles Chargers,37,10,Minnesota Vikings,LAC,-3.5,44.5,SoFi Stadium,False,72.0,0.0,,indoor
+2025-10-26,2025,8,False,Atlanta Falcons,10,34,Miami Dolphins,ATL,-7.0,44.5,Mercedes-Benz Stadium,False,72.0,0.0,,indoor
+2025-10-26,2025,8,False,Baltimore Ravens,30,16,Chicago Bears,BAL,-2.5,45,M&T Bank Stadium,False,60.0,2.0,38,
+2025-10-26,2025,8,False,Carolina Panthers,9,40,Buffalo Bills,BUF,-7.0,46.5,Bank of America Stadium,False,63.0,9.0,36,
+2025-10-26,2025,8,False,Cincinnati Bengals,38,39,New York Jets,CIN,-6.5,44.5,Paycor Stadium,False,57.0,8.0,48,
+2025-10-26,2025,8,False,Denver Broncos,44,24,Dallas Cowboys,DEN,-3.5,51,Empower Field at Mile High,False,67.0,4.0,25,
+2025-10-26,2025,8,False,Houston Texans,26,15,San Francisco 49ers,HOU,-2.0,42,NRG Stadium,False,72.0,0.0,,indoor
+2025-10-26,2025,8,False,Indianapolis Colts,38,14,Tennessee Titans,IND,-14.5,48.5,Lucas Oil Stadium,False,72.0,0.0,,indoor
+2025-10-26,2025,8,False,New England Patriots,32,13,Cleveland Browns,NE,-7.0,41,Gillette Stadium,False,53.0,7.0,52,
+2025-10-26,2025,8,False,New Orleans Saints,3,23,Tampa Bay Buccaneers,TB,-3.5,46.5,Caesars Superdome,False,72.0,0.0,,indoor
+2025-10-26,2025,8,False,Philadelphia Eagles,38,20,New York Giants,PHI,-7.0,44,Lincoln Financial Field,False,60.0,4.0,41,
+2025-10-27,2025,8,False,Pittsburgh Steelers,25,35,Green Bay Packers,GB,-3.0,45.5,Acrisure Stadium,False,46.0,5.0,56,
+2025-10-28,2025,8,False,Kansas City Chiefs,28,7,Washington Commanders,KC,-11.0,48,GEHA Field at Arrowhead Stadium,False,54.0,8.0,94,
+2025-10-31,2025,9,False,Miami Dolphins,6,28,Baltimore Ravens,BAL,-7.5,51,Hard Rock Stadium,False,73.0,5.0,57,
+2025-11-02,2025,9,False,Buffalo Bills,28,21,Kansas City Chiefs,KC,-1.5,52.5,Highmark Stadium,False,54.0,6.0,55,
+2025-11-02,2025,9,False,Cincinnati Bengals,42,47,Chicago Bears,CHI,-2.5,51.5,Paycor Stadium,False,50.0,6.0,74,
+2025-11-02,2025,9,False,Detroit Lions,24,27,Minnesota Vikings,DET,-9.5,48,Ford Field,False,72.0,0.0,,indoor
+2025-11-02,2025,9,False,Green Bay Packers,13,16,Carolina Panthers,GB,-13.0,43,Lambeau Field,False,47.0,15.0,53,
+2025-11-02,2025,9,False,Houston Texans,15,18,Denver Broncos,HOU,-2.5,40.5,NRG Stadium,False,72.0,0.0,,indoor
+2025-11-02,2025,9,False,Las Vegas Raiders,29,30,Jacksonville Jaguars,JAX,-2.5,44,Allegiant Stadium,False,72.0,0.0,,indoor
+2025-11-02,2025,9,False,Los Angeles Rams,34,10,New Orleans Saints,LAR,-14.0,44,SoFi Stadium,False,72.0,0.0,,indoor
+2025-11-02,2025,9,False,New England Patriots,24,23,Atlanta Falcons,NE,-5.0,45,Gillette Stadium,False,52.0,7.0,51,
+2025-11-02,2025,9,False,New York Giants,24,34,San Francisco 49ers,SF,-2.5,48.5,MetLife Stadium,False,56.0,5.0,47,
+2025-11-02,2025,9,False,Pittsburgh Steelers,27,20,Indianapolis Colts,IND,-3.0,51.5,Acrisure Stadium,False,56.0,2.0,66,
+2025-11-02,2025,9,False,Tennessee Titans,20,27,Los Angeles Chargers,LAC,-9.5,43.5,Nissan Stadium,False,46.0,5.0,84,
+2025-11-03,2025,9,False,Washington Commanders,14,38,Seattle Seahawks,SEA,-3.0,48,Northwest Stadium,False,53.0,3.0,70,
+2025-11-04,2025,9,False,Dallas Cowboys,17,27,Arizona Cardinals,DAL,-3.0,53.5,AT&T Stadium,False,72.0,0.0,,indoor
+2025-11-07,2025,10,False,Denver Broncos,10,7,Las Vegas Raiders,DEN,-7.0,43,Empower Field at Mile High,False,60.0,10.0,26,
+2025-11-09,2025,10,False,Carolina Panthers,7,17,New Orleans Saints,CAR,-5.5,38,Bank of America Stadium,False,73.0,15.0,52,
+2025-11-09,2025,10,False,Chicago Bears,24,20,New York Giants,CHI,-4.5,46.5,Soldier Field,False,33.0,10.0,68,snow
+2025-11-09,2025,10,False,Houston Texans,36,29,Jacksonville Jaguars,PICK,0.0,37.5,NRG Stadium,False,72.0,0.0,,indoor
+2025-11-09,2025,10,False,Indianapolis Colts,31,25,Atlanta Falcons,IND,-6.5,48,Olympiastadion,True,46.0,2.0,80,
+2025-11-09,2025,10,False,Miami Dolphins,30,13,Buffalo Bills,BUF,-9.5,50,Hard Rock Stadium,False,84.0,6.0,68,
+2025-11-09,2025,10,False,Minnesota Vikings,19,27,Baltimore Ravens,BAL,-4.0,49,U.S. Bank Stadium,False,72.0,0.0,,indoor
+2025-11-09,2025,10,False,New York Jets,27,20,Cleveland Browns,CLE,-1.5,37.5,MetLife Stadium,False,62.0,12.0,78,rain
+2025-11-09,2025,10,False,San Francisco 49ers,26,42,Los Angeles Rams,LAR,-6.0,49.5,Levi's Stadium,False,77.0,3.0,49,
+2025-11-09,2025,10,False,Seattle Seahawks,44,22,Arizona Cardinals,SEA,-7.0,45.5,Lumen Field,False,59.0,5.0,72,
+2025-11-09,2025,10,False,Tampa Bay Buccaneers,23,28,New England Patriots,TB,-2.5,48,Raymond James Stadium,False,82.0,11.0,74,
+2025-11-09,2025,10,False,Washington Commanders,22,44,Detroit Lions,DET,-8.0,49,Northwest Stadium,False,64.0,9.0,82,
+2025-11-10,2025,10,False,Los Angeles Chargers,25,10,Pittsburgh Steelers,LAC,-2.5,44.5,SoFi Stadium,False,72.0,0.0,,indoor
+2025-11-11,2025,10,False,Green Bay Packers,7,10,Philadelphia Eagles,GB,-1.0,45.5,Lambeau Field,False,33.0,9.0,55,
+2025-11-14,2025,11,False,New England Patriots,27,14,New York Jets,NE,-13.0,43,Gillette Stadium,False,39.0,9.0,76,
+2025-11-16,2025,11,False,Arizona Cardinals,22,41,San Francisco 49ers,SF,-3.5,48.5,State Farm Stadium,False,73.0,10.0,38,retractable (open roof)
+2025-11-16,2025,11,False,Atlanta Falcons,27,30,Carolina Panthers,ATL,-4.0,42,Mercedes-Benz Stadium,False,72.0,0.0,,indoor
+2025-11-16,2025,11,False,Buffalo Bills,44,32,Tampa Bay Buccaneers,BUF,-6.0,46.5,Highmark Stadium,False,38.0,20.0,50,
+2025-11-16,2025,11,False,Cleveland Browns,16,23,Baltimore Ravens,BAL,-9.0,38.5,Huntington Bank Field,False,44.0,20.0,53,
+2025-11-16,2025,11,False,Denver Broncos,22,19,Kansas City Chiefs,KC,-4.0,45,Empower Field at Mile High,False,70.0,6.0,23,
+2025-11-16,2025,11,False,Jacksonville Jaguars,35,6,Los Angeles Chargers,LAC,-3.0,44,EverBank Stadium,False,74.0,9.0,50,
+2025-11-16,2025,11,False,Los Angeles Rams,21,19,Seattle Seahawks,LAR,-3.0,48.5,SoFi Stadium,False,72.0,0.0,,indoor
+2025-11-16,2025,11,False,Miami Dolphins,16,13,Washington Commanders,MIA,-2.5,47,Santiago Bernabeu Stadium,True,72.0,0.0,,indoor
+2025-11-16,2025,11,False,Minnesota Vikings,17,19,Chicago Bears,MIN,-3.0,48,U.S. Bank Stadium,False,72.0,0.0,,indoor
+2025-11-16,2025,11,False,New York Giants,20,27,Green Bay Packers,GB,-7.0,42,MetLife Stadium,False,55.0,17.0,31,
+2025-11-16,2025,11,False,Pittsburgh Steelers,34,12,Cincinnati Bengals,PIT,-5.5,49,Acrisure Stadium,False,46.0,17.0,50,
+2025-11-16,2025,11,False,Tennessee Titans,13,16,Houston Texans,HOU,-6.0,37,Nissan Stadium,False,64.0,8.0,26,
+2025-11-17,2025,11,False,Philadelphia Eagles,16,9,Detroit Lions,PHI,-3.0,46.5,Lincoln Financial Field,False,45.0,15.0,43,
+2025-11-18,2025,11,False,Las Vegas Raiders,16,33,Dallas Cowboys,DAL,-3.5,50,Allegiant Stadium,False,72.0,0.0,,indoor
+2025-11-21,2025,12,False,Houston Texans,23,19,Buffalo Bills,BUF,-6.0,43.5,NRG Stadium,False,72.0,0.0,,indoor
+2025-11-23,2025,12,False,Arizona Cardinals,24,27,Jacksonville Jaguars,JAX,-2.5,47.5,State Farm Stadium,False,72.0,0.0,,indoor
+2025-11-23,2025,12,False,Baltimore Ravens,23,10,New York Jets,BAL,-14.0,44,M&T Bank Stadium,False,54.0,3.0,69,
+2025-11-23,2025,12,False,Chicago Bears,31,28,Pittsburgh Steelers,CHI,-2.5,46.5,Soldier Field,False,51.0,3.0,58,
+2025-11-23,2025,12,False,Cincinnati Bengals,20,26,New England Patriots,NE,-7.5,50,Paycor Stadium,False,54.0,7.0,61,
+2025-11-23,2025,12,False,Dallas Cowboys,24,21,Philadelphia Eagles,PHI,-3.0,47.5,AT&T Stadium,False,72.0,0.0,,indoor
+2025-11-23,2025,12,False,Detroit Lions,34,27,New York Giants,DET,-13.0,50.5,Ford Field,False,72.0,0.0,,indoor
+2025-11-23,2025,12,False,Green Bay Packers,23,6,Minnesota Vikings,GB,-6.5,41.5,Lambeau Field,False,43.0,10.0,60,
+2025-11-23,2025,12,False,Kansas City Chiefs,23,20,Indianapolis Colts,KC,-3.0,49.5,GEHA Field at Arrowhead Stadium,False,46.0,5.0,93,
+2025-11-23,2025,12,False,Las Vegas Raiders,10,24,Cleveland Browns,LVR,-4.0,36,Allegiant Stadium,False,72.0,0.0,,indoor
+2025-11-23,2025,12,False,New Orleans Saints,10,24,Atlanta Falcons,NO,-2.0,40,Caesars Superdome,False,72.0,0.0,,indoor
+2025-11-23,2025,12,False,Tennessee Titans,24,30,Seattle Seahawks,SEA,-12.0,40.5,Nissan Stadium,False,55.0,1.0,64,
+2025-11-24,2025,12,False,Los Angeles Rams,34,7,Tampa Bay Buccaneers,LAR,-7.0,49.5,SoFi Stadium,False,72.0,0.0,,indoor
+2025-11-25,2025,12,False,San Francisco 49ers,20,9,Carolina Panthers,SF,-7.5,50,Levi's Stadium,False,58.0,3.0,78,
+2025-11-27,2025,13,False,Dallas Cowboys,31,28,Kansas City Chiefs,KC,-3.0,52.5,AT&T Stadium,False,72.0,0.0,,indoor
+2025-11-27,2025,13,False,Detroit Lions,24,31,Green Bay Packers,DET,-3.0,48.5,Ford Field,False,72.0,0.0,,indoor
+2025-11-28,2025,13,False,Baltimore Ravens,14,32,Cincinnati Bengals,BAL,-7.5,51.5,M&T Bank Stadium,False,38.0,11.0,44,
+2025-11-28,2025,13,False,Philadelphia Eagles,15,24,Chicago Bears,PHI,-7.0,44,Lincoln Financial Field,False,42.0,18.0,35,
+2025-11-30,2025,13,False,Carolina Panthers,31,28,Los Angeles Rams,LAR,-10.0,45,Bank of America Stadium,False,45.0,3.0,57,
+2025-11-30,2025,13,False,Cleveland Browns,8,26,San Francisco 49ers,SF,-5.0,35.5,Huntington Bank Field,False,35.0,20.0,73,
+2025-11-30,2025,13,False,Indianapolis Colts,16,20,Houston Texans,IND,-3.0,45,Lucas Oil Stadium,False,72.0,0.0,,indoor
+2025-11-30,2025,13,False,Los Angeles Chargers,31,14,Las Vegas Raiders,LAC,-9.5,40.5,SoFi Stadium,False,72.0,0.0,,indoor
+2025-11-30,2025,13,False,Miami Dolphins,21,17,New Orleans Saints,MIA,-5.0,41.5,Hard Rock Stadium,False,76.0,10.0,87,
+2025-11-30,2025,13,False,New York Jets,27,24,Atlanta Falcons,ATL,-3.0,39,MetLife Stadium,False,43.0,8.0,79,
+2025-11-30,2025,13,False,Pittsburgh Steelers,7,26,Buffalo Bills,BUF,-3.0,46,Acrisure Stadium,False,34.0,16.0,68,
+2025-11-30,2025,13,False,Seattle Seahawks,26,0,Minnesota Vikings,SEA,-12.0,41.5,Lumen Field,False,45.0,2.0,75,
+2025-11-30,2025,13,False,Tampa Bay Buccaneers,20,17,Arizona Cardinals,TB,-3.5,44.5,Raymond James Stadium,False,80.0,8.0,56,
+2025-11-30,2025,13,False,Tennessee Titans,3,25,Jacksonville Jaguars,JAX,-6.0,41.5,Nissan Stadium,False,38.0,7.0,79,
+2025-12-01,2025,13,False,Washington Commanders,26,27,Denver Broncos,DEN,-6.0,43,Northwest Stadium,False,40.0,13.0,77,
+2025-12-02,2025,13,False,New England Patriots,33,15,New York Giants,NE,-7.0,46.5,Gillette Stadium,False,29.0,4.0,61,
+2025-12-05,2025,14,False,Detroit Lions,44,30,Dallas Cowboys,DET,-3.0,54,Ford Field,False,72.0,0.0,,indoor
+2025-12-07,2025,14,False,Arizona Cardinals,17,45,Los Angeles Rams,LAR,-10.0,48,State Farm Stadium,False,68.0,1.0,30,retractable (open roof)
+2025-12-07,2025,14,False,Atlanta Falcons,9,37,Seattle Seahawks,SEA,-6.5,44,Mercedes-Benz Stadium,False,72.0,0.0,,indoor
+2025-12-07,2025,14,False,Baltimore Ravens,22,27,Pittsburgh Steelers,BAL,-5.5,42.5,M&T Bank Stadium,False,44.0,6.0,51,
+2025-12-07,2025,14,False,Buffalo Bills,39,34,Cincinnati Bengals,BUF,-6.0,53.5,Highmark Stadium,False,31.0,12.0,86,snow
+2025-12-07,2025,14,False,Cleveland Browns,29,31,Tennessee Titans,CLE,-3.5,34,Huntington Bank Field,False,33.0,6.0,86,snow
+2025-12-07,2025,14,False,Green Bay Packers,28,21,Chicago Bears,GB,-6.5,43.5,Lambeau Field,False,16.0,9.0,55,
+2025-12-07,2025,14,False,Jacksonville Jaguars,36,19,Indianapolis Colts,IND,-1.5,46,EverBank Stadium,False,61.0,7.0,98,
+2025-12-07,2025,14,False,Las Vegas Raiders,17,24,Denver Broncos,DEN,-8.0,40.5,Allegiant Stadium,False,72.0,0.0,,indoor
+2025-12-07,2025,14,False,Minnesota Vikings,31,0,Washington Commanders,WAS,-1.5,44,U.S. Bank Stadium,False,72.0,0.0,,indoor
+2025-12-07,2025,14,False,New York Jets,10,34,Miami Dolphins,MIA,-2.5,41,MetLife Stadium,False,41.0,6.0,58,
+2025-12-07,2025,14,False,Tampa Bay Buccaneers,20,24,New Orleans Saints,TB,-9.0,41.5,Raymond James Stadium,False,73.0,6.0,88,
+2025-12-08,2025,14,False,Kansas City Chiefs,10,20,Houston Texans,KC,-3.5,41,GEHA Field at Arrowhead Stadium,False,27.0,8.0,80,
+2025-12-09,2025,14,False,Los Angeles Chargers,22,19,Philadelphia Eagles,PHI,-2.0,41.5,SoFi Stadium,False,72.0,0.0,,indoor
+2025-12-12,2025,15,False,Tampa Bay Buccaneers,28,29,Atlanta Falcons,TB,-4.5,44,Raymond James Stadium,False,56.0,5.0,58,
+2025-12-14,2025,15,False,Chicago Bears,31,3,Cleveland Browns,CHI,-7.5,38,Soldier Field,False,8.0,6.0,62,
+2025-12-14,2025,15,False,Cincinnati Bengals,0,24,Baltimore Ravens,BAL,-3.0,51.5,Paycor Stadium,False,10.0,7.0,63,
+2025-12-14,2025,15,False,Denver Broncos,34,26,Green Bay Packers,GB,-1.0,42.5,Empower Field at Mile High,False,65.0,3.0,16,
+2025-12-14,2025,15,False,Houston Texans,40,20,Arizona Cardinals,HOU,-10.5,42,NRG Stadium,False,72.0,0.0,,indoor
+2025-12-14,2025,15,False,Jacksonville Jaguars,48,20,New York Jets,JAX,-14.0,41,EverBank Stadium,False,70.0,11.0,60,
+2025-12-14,2025,15,False,Kansas City Chiefs,13,16,Los Angeles Chargers,KC,-6.0,41.5,GEHA Field at Arrowhead Stadium,False,15.0,3.0,44,
+2025-12-14,2025,15,False,Los Angeles Rams,41,34,Detroit Lions,LAR,-6.0,55,SoFi Stadium,False,72.0,0.0,,indoor
+2025-12-14,2025,15,False,New England Patriots,31,35,Buffalo Bills,BUF,-1.5,49,Gillette Stadium,False,32.0,6.0,86,snow
+2025-12-14,2025,15,False,New Orleans Saints,20,17,Carolina Panthers,CAR,-3.0,40.5,Caesars Superdome,False,72.0,0.0,,indoor
+2025-12-14,2025,15,False,New York Giants,21,29,Washington Commanders,NYG,-2.5,46.5,MetLife Stadium,False,27.0,13.0,69,
+2025-12-14,2025,15,False,Philadelphia Eagles,31,0,Las Vegas Raiders,PHI,-12.5,38,Lincoln Financial Field,False,30.0,20.0,56,
+2025-12-14,2025,15,False,San Francisco 49ers,37,24,Tennessee Titans,SF,-12.5,44.5,Levi's Stadium,False,54.0,4.0,82,fog
+2025-12-14,2025,15,False,Seattle Seahawks,18,16,Indianapolis Colts,SEA,-14.0,42.5,Lumen Field,False,51.0,9.0,87,
+2025-12-15,2025,15,False,Dallas Cowboys,26,34,Minnesota Vikings,DAL,-5.5,47.5,AT&T Stadium,False,72.0,0.0,,indoor
+2025-12-16,2025,15,False,Pittsburgh Steelers,28,15,Miami Dolphins,PIT,-3.0,42.5,Acrisure Stadium,False,17.0,7.0,71,
+2025-12-19,2025,16,False,Seattle Seahawks,38,37,Los Angeles Rams,SEA,-1.5,42,Lumen Field,False,51.0,17.0,91,
+2025-12-20,2025,16,False,Chicago Bears,22,16,Green Bay Packers,CHI,-1.5,46.5,Soldier Field,False,37.0,6.0,48,
+2025-12-20,2025,16,False,Washington Commanders,18,29,Philadelphia Eagles,PHI,-7.0,44,Northwest Stadium,False,42.0,7.0,49,
+2025-12-21,2025,16,False,Arizona Cardinals,19,26,Atlanta Falcons,ATL,-2.5,48.5,State Farm Stadium,False,72.0,0.0,,indoor
+2025-12-21,2025,16,False,Baltimore Ravens,24,28,New England Patriots,BAL,-3.0,49,M&T Bank Stadium,False,40.0,2.0,36,
+2025-12-21,2025,16,False,Carolina Panthers,23,20,Tampa Bay Buccaneers,TB,-3.0,45,Bank of America Stadium,False,61.0,8.0,28,
+2025-12-21,2025,16,False,Cleveland Browns,20,23,Buffalo Bills,BUF,-10.5,41.5,Huntington Bank Field,False,25.0,16.0,68,
+2025-12-21,2025,16,False,Dallas Cowboys,17,34,Los Angeles Chargers,DAL,-2.0,50,AT&T Stadium,False,72.0,0.0,,indoor
+2025-12-21,2025,16,False,Denver Broncos,20,34,Jacksonville Jaguars,DEN,-3.5,47,Empower Field at Mile High,False,62.0,3.0,26,
+2025-12-21,2025,16,False,Detroit Lions,24,29,Pittsburgh Steelers,DET,-7.0,52,Ford Field,False,72.0,0.0,,indoor
+2025-12-21,2025,16,False,Houston Texans,23,21,Las Vegas Raiders,HOU,-14.0,38.5,NRG Stadium,False,72.0,0.0,,indoor
+2025-12-21,2025,16,False,New Orleans Saints,29,6,New York Jets,NO,-6.5,40.5,Caesars Superdome,False,72.0,0.0,,indoor
+2025-12-21,2025,16,False,New York Giants,13,16,Minnesota Vikings,MIN,-2.5,43,MetLife Stadium,False,46.0,20.0,37,
+2025-12-21,2025,16,False,Tennessee Titans,26,9,Kansas City Chiefs,KC,-2.5,37.5,Nissan Stadium,False,51.0,8.0,27,
+2025-12-22,2025,16,False,Miami Dolphins,21,45,Cincinnati Bengals,CIN,-4.0,48.5,Hard Rock Stadium,False,81.0,7.0,64,
+2025-12-23,2025,16,False,Indianapolis Colts,27,48,San Francisco 49ers,SF,-5.5,46,Lucas Oil Stadium,False,72.0,0.0,,indoor
+2025-12-25,2025,17,False,Minnesota Vikings,23,10,Detroit Lions,DET,-7.5,43,U.S. Bank Stadium,False,72.0,0.0,,indoor
+2025-12-25,2025,17,False,Washington Commanders,23,30,Dallas Cowboys,DAL,-10.0,50.5,Northwest Stadium,False,50.0,7.0,53,
+2025-12-26,2025,17,False,Kansas City Chiefs,13,20,Denver Broncos,DEN,-13.5,36.5,GEHA Field at Arrowhead Stadium,False,57.0,3.0,99,fog
+2025-12-27,2025,17,False,Green Bay Packers,24,41,Baltimore Ravens,GB,-3.0,38.5,Lambeau Field,False,36.0,10.0,95,fog
+2025-12-27,2025,17,False,Los Angeles Chargers,16,20,Houston Texans,LAC,-1.0,39.5,SoFi Stadium,False,72.0,0.0,,indoor
+2025-12-28,2025,17,False,Buffalo Bills,12,13,Philadelphia Eagles,BUF,-1.5,44,Highmark Stadium,False,38.0,6.0,94,rain
+2025-12-28,2025,17,False,Carolina Panthers,10,27,Seattle Seahawks,SEA,-7.0,42.5,Bank of America Stadium,False,43.0,2.0,94,rain
+2025-12-28,2025,17,False,Cincinnati Bengals,37,14,Arizona Cardinals,CIN,-7.5,53,Paycor Stadium,False,65.0,9.0,87,
+2025-12-28,2025,17,False,Cleveland Browns,13,6,Pittsburgh Steelers,PIT,-3.0,34.5,Huntington Bank Field,False,45.0,14.0,95,fog
+2025-12-28,2025,17,False,Indianapolis Colts,17,23,Jacksonville Jaguars,JAX,-5.5,48.5,Lucas Oil Stadium,False,72.0,0.0,,indoor
+2025-12-28,2025,17,False,Las Vegas Raiders,10,34,New York Giants,NYG,-2.5,41.5,Allegiant Stadium,False,72.0,0.0,,indoor
+2025-12-28,2025,17,False,Miami Dolphins,20,17,Tampa Bay Buccaneers,TB,-5.5,44.5,Hard Rock Stadium,False,80.0,3.0,51,
+2025-12-28,2025,17,False,New York Jets,10,42,New England Patriots,NE,-13.5,43,MetLife Stadium,False,29.0,4.0,81,
+2025-12-28,2025,17,False,San Francisco 49ers,42,38,Chicago Bears,SF,-3.5,52.5,Levi's Stadium,False,53.0,5.0,65,
+2025-12-28,2025,17,False,Tennessee Titans,26,34,New Orleans Saints,NO,-1.5,39.5,Nissan Stadium,False,71.0,14.0,71,
+2025-12-30,2025,17,False,Atlanta Falcons,27,24,Los Angeles Rams,LAR,-7.5,50,Mercedes-Benz Stadium,False,72.0,0.0,,indoor
+2026-01-03,2025,18,False,San Francisco 49ers,3,13,Seattle Seahawks,SEA,-2.5,47.5,Levi's Stadium,False,57.0,8.0,81,
+2026-01-03,2025,18,False,Tampa Bay Buccaneers,16,14,Carolina Panthers,TB,-3.0,43.5,Raymond James Stadium,False,69.0,11.0,85,rain
+2026-01-04,2025,18,False,Atlanta Falcons,19,17,New Orleans Saints,ATL,-3.5,43,Mercedes-Benz Stadium,False,72.0,0.0,,indoor
+2026-01-04,2025,18,False,Buffalo Bills,35,8,New York Jets,BUF,-8.0,37,Highmark Stadium,False,27.0,13.0,75,
+2026-01-04,2025,18,False,Chicago Bears,16,19,Detroit Lions,CHI,-3.5,50.5,Soldier Field,False,33.0,4.0,70,
+2026-01-04,2025,18,False,Cincinnati Bengals,18,20,Cleveland Browns,CIN,-8.0,45.5,Paycor Stadium,False,37.0,0.0,56,
+2026-01-04,2025,18,False,Denver Broncos,19,3,Los Angeles Chargers,DEN,-14.5,37.5,Empower Field at Mile High,False,69.0,16.0,7,
+2026-01-04,2025,18,False,Houston Texans,38,30,Indianapolis Colts,HOU,-11.0,39,NRG Stadium,False,72.0,0.0,,indoor
+2026-01-04,2025,18,False,Jacksonville Jaguars,41,7,Tennessee Titans,JAX,-13.5,47.5,EverBank Stadium,False,58.0,7.0,76,
+2026-01-04,2025,18,False,Las Vegas Raiders,14,12,Kansas City Chiefs,KC,-4.5,36,Allegiant Stadium,False,72.0,0.0,,indoor
+2026-01-04,2025,18,False,Los Angeles Rams,37,20,Arizona Cardinals,LAR,-13.5,47.5,SoFi Stadium,False,72.0,0.0,,indoor
+2026-01-04,2025,18,False,Minnesota Vikings,16,3,Green Bay Packers,MIN,-10.5,36.5,U.S. Bank Stadium,False,72.0,0.0,,indoor
+2026-01-04,2025,18,False,New England Patriots,38,10,Miami Dolphins,NE,-11.5,45.5,Gillette Stadium,False,29.0,6.0,56,
+2026-01-04,2025,18,False,New York Giants,34,17,Dallas Cowboys,DAL,-3.5,49,MetLife Stadium,False,33.0,7.0,52,
+2026-01-04,2025,18,False,Philadelphia Eagles,17,24,Washington Commanders,PHI,-4.5,39,Lincoln Financial Field,False,35.0,9.0,47,
+2026-01-04,2025,18,False,Pittsburgh Steelers,26,24,Baltimore Ravens,BAL,-3.5,40.5,Acrisure Stadium,False,25.0,3.0,81,
+2026-01-10,2025,Wildcard,True,Carolina Panthers,31,34,Los Angeles Rams,LAR,-10.5,46,Bank of America Stadium,False,72.0,16.0,61,
+2026-01-10,2025,Wildcard,True,Chicago Bears,31,27,Green Bay Packers,GB,-1.0,44.5,Soldier Field,False,32.0,6.0,80,
+2026-01-11,2025,Wildcard,True,Jacksonville Jaguars,24,27,Buffalo Bills,JAX,-1.5,51.5,EverBank Stadium,False,62.0,6.0,80,
+2026-01-11,2025,Wildcard,True,New England Patriots,16,3,Los Angeles Chargers,NE,-3.5,46,Gillette Stadium,False,35.0,10.0,69,
+2026-01-11,2025,Wildcard,True,Philadelphia Eagles,19,23,San Francisco 49ers,PHI,-6.0,44.5,Lincoln Financial Field,False,46.0,22.0,44,
+2026-01-12,2025,Wildcard,True,Pittsburgh Steelers,6,30,Houston Texans,HOU,-3.0,38.5,Acrisure Stadium,False,32.0,9.0,58,
+2026-01-17,2025,Division,True,Denver Broncos,33,30,Buffalo Bills,DEN,-1.5,46,Empower Field at Mile High,False,36.0,5.0,21,
+2026-01-17,2025,Division,True,Seattle Seahawks,41,6,San Francisco 49ers,SEA,-7.5,45,Lumen Field,False,46.0,5.0,72,
+2026-01-18,2025,Division,True,Chicago Bears,17,20,Los Angeles Rams,LAR,-3.5,48.5,Soldier Field,False,19.0,6.0,65,snow
+2026-01-18,2025,Division,True,New England Patriots,28,16,Houston Texans,NE,-3.5,41,Gillette Stadium,False,35.0,2.0,88,snow | freezing rain | rain | fog
+2026-01-25,2025,Conference,True,Denver Broncos,7,10,New England Patriots,NE,-4.0,43,Empower Field at Mile High,False,26.0,10.0,38,snow
+2026-01-25,2025,Conference,True,Seattle Seahawks,31,27,Los Angeles Rams,SEA,-2.5,46,Lumen Field,False,41.0,2.0,67,
+2026-02-08,2025,Superbowl,True,New England Patriots,13,29,Seattle Seahawks,SEA,-5.0,45.5,Levi's Stadium,True,67.0,7.0,50,
