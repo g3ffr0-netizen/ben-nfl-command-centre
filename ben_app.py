@@ -5,6 +5,7 @@ import math
 import os
 import base64
 import json
+import urllib.parse
 import urllib.request
 from datetime import date
 
@@ -187,6 +188,197 @@ def _lock_and_push_live_games(new_df: pd.DataFrame, commit_msg: str):
         file_name=LIVE_LOG_FILE,
         mime="text/csv",
     )
+
+
+# =====================================================================
+# LIVE ESPN NFL SCOREBOARD & ODDS FETCHERS (NO API KEY REQUIRED)
+# =====================================================================
+ESPN_SCOREBOARD_URL = "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard"
+
+ROUND_OPTIONS = {
+    "Current round (auto)": (None, None),
+    **{f"Week {w}": (2, w) for w in range(1, 19)},
+    "Wild Card": (3, 1),
+    "Divisional": (3, 2),
+    "Conference": (3, 3),
+    "Super Bowl": (3, 5),
+}
+
+PLAYOFF_WEEK_LABELS = {1: "Wildcard", 2: "Division", 3: "Conference", 5: "Superbowl"}
+
+
+@st.cache_data(ttl=600, show_spinner=False)
+def fetch_espn_scoreboard(
+    season_year: int | None = None,
+    seasontype: int | None = None,
+    week: int | None = None,
+) -> dict:
+    """Fetch public NFL scoreboard, scores, and odds from ESPN."""
+    params = {}
+    if season_year is not None:
+        params["dates"] = str(int(season_year))
+    if seasontype is not None:
+        params["seasontype"] = str(int(seasontype))
+    if week is not None:
+        params["week"] = str(int(week))
+
+    url = ESPN_SCOREBOARD_URL
+    if params:
+        url = f"{url}?{urllib.parse.urlencode(params)}"
+
+    req = urllib.request.Request(url, headers={"User-Agent": "Unicorn-NFL-Engine/1.0"})
+    with urllib.request.urlopen(req, timeout=15) as resp:
+        return json.loads(resp.read().decode("utf-8"))
+
+
+def parse_espn_slate(data: dict, team_1_is_home: bool = True) -> tuple[str, dict]:
+    """Convert ESPN scoreboard events into Mode 1 CSV slate lines."""
+    season_info = data.get("season") or {}
+    week_info = data.get("week") or {}
+    season_year = season_info.get("year")
+    seasontype = season_info.get("type", 2)
+    week_num = week_info.get("number")
+    events = data.get("events") or []
+
+    upcoming = [
+        ev for ev in events
+        if not ((ev.get("competitions") or [{}])[0].get("status", {}).get("type", {}).get("completed", False))
+    ]
+    all_completed_fallback = False
+    selected = upcoming
+    if not selected and events:
+        selected = events
+        all_completed_fallback = True
+
+    lines = []
+    missing_odds = 0
+    for ev in selected:
+        comps = ev.get("competitions") or []
+        if not comps:
+            continue
+        comp = comps[0]
+        competitors = comp.get("competitors") or []
+        home = next((c for c in competitors if c.get("homeAway") == "home"), None)
+        away = next((c for c in competitors if c.get("homeAway") == "away"), None)
+        if not home or not away:
+            continue
+
+        home_name = norm_team((home.get("team") or {}).get("displayName", ""))
+        away_name = norm_team((away.get("team") or {}).get("displayName", ""))
+
+        odds_list = comp.get("odds") or []
+        o0 = odds_list[0] if odds_list else {}
+        raw_spread = o0.get("spread")
+        if raw_spread is None:
+            home_spread = 0.0
+            missing_odds += 1
+        else:
+            home_spread = float(raw_spread)
+
+        raw_ou = o0.get("overUnder")
+        ou_str = "" if raw_ou is None else f"{float(raw_ou):g}"
+
+        if team_1_is_home:
+            lines.append(f"{home_name}, {away_name}, {home_spread:g}, {ou_str}, 0.0")
+        else:
+            away_spread = 0.0 if home_spread == 0 else -home_spread
+            lines.append(f"{away_name}, {home_name}, {away_spread:g}, {ou_str}, 0.0")
+
+    meta = {
+        "season": season_year,
+        "seasontype": seasontype,
+        "week": week_num,
+        "game_count": len(lines),
+        "missing_odds": missing_odds,
+        "all_completed_fallback": all_completed_fallback,
+    }
+    return "\n".join(lines), meta
+
+
+def parse_espn_completed_scores(data: dict) -> pd.DataFrame:
+    """Extract completed NFL games from an ESPN scoreboard payload in Spreadspoke schema."""
+    events = data.get("events") or []
+    if not events:
+        return pd.DataFrame()
+
+    season_info = data.get("season") or {}
+    week_info = data.get("week") or {}
+    season_year = season_info.get("year") or date.today().year
+    seasontype = season_info.get("type", 2)
+    week_num = week_info.get("number") or 1
+    week_label = PLAYOFF_WEEK_LABELS.get(week_num, str(week_num)) if seasontype == 3 else str(week_num)
+
+    rows = []
+    for ev in events:
+        comps = ev.get("competitions") or []
+        if not comps:
+            continue
+        comp = comps[0]
+        if not (comp.get("status", {}).get("type", {}).get("completed", False)):
+            continue
+        competitors = comp.get("competitors") or []
+        home = next((c for c in competitors if c.get("homeAway") == "home"), None)
+        away = next((c for c in competitors if c.get("homeAway") == "away"), None)
+        if not home or not away:
+            continue
+
+        try:
+            score_h = float(home.get("score"))
+            score_a = float(away.get("score"))
+        except (TypeError, ValueError):
+            continue
+
+        rows.append({
+            "schedule_date": str(ev.get("date", ""))[:10],
+            "schedule_season": int(season_year),
+            "schedule_week": week_label,
+            "schedule_playoff": bool(seasontype == 3),
+            "team_home": norm_team((home.get("team") or {}).get("displayName", "")),
+            "score_home": score_h,
+            "score_away": score_a,
+            "team_away": norm_team((away.get("team") or {}).get("displayName", "")),
+            "team_favorite_id": "",
+            "spread_favorite": 0.0,
+            "over_under_line": np.nan,
+            "stadium_neutral": bool(comp.get("neutralSite", False)),
+        })
+
+    return pd.DataFrame(rows)
+
+
+@st.cache_data(ttl=600, show_spinner=False)
+def fetch_espn_completed_season_scores(target_week: str = "All completed weeks this season") -> tuple[pd.DataFrame, str]:
+    """Fetch completed game scores from ESPN for either one round or all completed weeks this season."""
+    current = fetch_espn_scoreboard()
+    season_info = current.get("season") or {}
+    week_info = current.get("week") or {}
+    season_year = season_info.get("year") or date.today().year
+    curr_type = season_info.get("type", 2)
+    curr_week = week_info.get("number") or 1
+
+    if target_week == "All completed weeks this season":
+        frames = []
+        max_reg_week = curr_week if curr_type == 2 else 18
+        for wk in range(1, max_reg_week + 1):
+            df_wk = parse_espn_completed_scores(fetch_espn_scoreboard(season_year=season_year, seasontype=2, week=wk))
+            if not df_wk.empty:
+                frames.append(df_wk)
+        if curr_type == 3:
+            for wk in [w for w in (1, 2, 3, 5) if w <= curr_week]:
+                df_po = parse_espn_completed_scores(fetch_espn_scoreboard(season_year=season_year, seasontype=3, week=wk))
+                if not df_po.empty:
+                    frames.append(df_po)
+        if not frames:
+            return pd.DataFrame(), f"{season_year} (0 completed games)"
+        combined = pd.concat(frames, ignore_index=True).drop_duplicates(
+            subset=["schedule_date", "team_home", "team_away"], keep="last"
+        )
+        return combined, f"{season_year} Weeks 1–{curr_week}"
+
+    st_type, wk = ROUND_OPTIONS[target_week]
+    data = fetch_espn_scoreboard(season_year=season_year, seasontype=st_type, week=wk)
+    df_one = parse_espn_completed_scores(data)
+    return df_one, f"{season_year} {target_week}"
 
 
 # =====================================================================
@@ -418,6 +610,52 @@ st.caption("Locked 60-Year Historical Elo + Spreadspoke Rolling Offense/Defense 
 # =====================================================================
 # MODE 1: WEEK AHEAD SLATE SCANNER (WITH QB / KEY INJURY ADJUSTMENTS)
 # =====================================================================
+def _format_round_label(meta: dict) -> str:
+    season = meta.get("season") or ""
+    wk = meta.get("week")
+    if meta.get("seasontype") == 3 and wk in PLAYOFF_WEEK_LABELS:
+        return f"{season} {PLAYOFF_WEEK_LABELS[wk]}".strip()
+    return f"{season} Week {wk}".strip() if wk is not None else str(season)
+
+
+def _apply_fetched_slate(choice: str):
+    st_type, wk = ROUND_OPTIONS[choice]
+    data = fetch_espn_scoreboard() if st_type is None else fetch_espn_scoreboard(seasontype=st_type, week=wk)
+    t1_home = st.session_state.get("team_1_is_home", True)
+    text, meta = parse_espn_slate(data, team_1_is_home=t1_home)
+    round_lbl = _format_round_label(meta)
+    if meta["game_count"] == 0:
+        st.session_state["slate_status"] = ("warning", f"No games returned by ESPN for {choice} yet.")
+        return
+
+    st.session_state["slate_text"] = text
+    st.session_state["slate_uploader_ver"] = st.session_state.get("slate_uploader_ver", 0) + 1
+    notes = []
+    if meta["all_completed_fallback"]:
+        notes.append("round already completed — loaded full round matchups")
+    if meta["missing_odds"]:
+        notes.append(f"{meta['missing_odds']} game(s) without posted odds defaulted to 0.0")
+    suffix = f" ({'; '.join(notes)})" if notes else ""
+    st.session_state["slate_status"] = (
+        "success",
+        f"Loaded {meta['game_count']} games for {round_lbl} from ESPN{suffix}.",
+    )
+
+
+def _cb_fetch_slate():
+    choice = st.session_state.get("espn_week_choice", "Current round (auto)")
+    try:
+        _apply_fetched_slate(choice)
+    except Exception as exc:
+        st.session_state["slate_status"] = ("warning", f"Could not fetch ESPN slate ({exc}). Paste or upload games below.")
+
+
+def _cb_clear_slate():
+    st.session_state["slate_text"] = ""
+    st.session_state["slate_uploader_ver"] = st.session_state.get("slate_uploader_ver", 0) + 1
+    st.session_state["slate_status"] = ("info", "Slate cleared. Fetch a round above, upload a file, or paste matchups below.")
+
+
 if mode == "1. Week Ahead Slate Scanner (Spread + O/U + PLE)":
     st.subheader("⚡ Week Ahead Slate Scanner (`Team 1, Team 2, Spread, O/U, Injury_Adj_T1`)")
     st.caption(
@@ -425,33 +663,77 @@ if mode == "1. Week Ahead Slate Scanner (Spread + O/U + PLE)":
         "(e.g. `-5.5` if Team 1's starting QB is out; `+5.5` if Team 2's starting QB is out; `0` if healthy)."
     )
 
+    st.session_state.setdefault("slate_text", "")
+    st.session_state.setdefault("slate_status", None)
+    st.session_state.setdefault("slate_uploader_ver", 0)
+    st.session_state.setdefault("slate_initialized", False)
+    st.session_state.setdefault("team_1_is_home", True)
+    st.session_state.setdefault("espn_week_choice", "Current round (auto)")
+
+    if not st.session_state["slate_initialized"]:
+        st.session_state["slate_initialized"] = True
+        try:
+            _apply_fetched_slate("Current round (auto)")
+        except Exception as exc:
+            st.session_state["slate_status"] = (
+                "warning",
+                f"Could not auto-fetch ESPN slate ({exc}). Paste or upload games below.",
+            )
+
+    with st.container(border=True):
+        c_wk, c_fetch, c_clr = st.columns([2.2, 1.4, 1.0], vertical_alignment="bottom")
+        with c_wk:
+            st.selectbox("NFL round to fetch", list(ROUND_OPTIONS.keys()), key="espn_week_choice")
+        with c_fetch:
+            st.button(
+                "Fetch NFL games & odds",
+                icon=":material/download:",
+                type="primary",
+                width="stretch",
+                key="btn_fetch_slate",
+                on_click=_cb_fetch_slate,
+            )
+        with c_clr:
+            st.button(
+                "Clear slate",
+                icon=":material/delete:",
+                width="stretch",
+                key="btn_clear_slate",
+                on_click=_cb_clear_slate,
+            )
+
+    if st.session_state.get("slate_status"):
+        lvl, msg = st.session_state["slate_status"]
+        getattr(st, lvl)(msg)
+
     c_up, c_home = st.columns([2, 1])
     with c_up:
-        up_txt = st.file_uploader("Drop `todays nfl games.txt` or weekly slate `.csv`", type=["txt", "csv"])
+        up_txt = st.file_uploader(
+            "Upload weekly slate (.txt or .csv)",
+            type=["txt", "csv"],
+            key=f"slate_uploader_{st.session_state['slate_uploader_ver']}",
+        )
     with c_home:
         team_1_is_home = st.radio(
             "Home Team Order",
             [True, False],
+            key="team_1_is_home",
             format_func=lambda x: "Team 1 is Home" if x else "Team 1 is Away (Team 2 Home)",
         )
 
-    default_slate = """Chargers, Ravens, 3.5, 45.5, 0.0
-Patriots, Lions, -2.5, 48.5, 0.0
-Chiefs, Falcons, -7.5, 47.5, 0.0
-Texans, Browns, -1.5, 41.5, 0.0
-Vikings, Packers, -2.5, 45.5, 0.0
-Dolphins, Colts, 1.5, 45.5, 0.0
-Panthers, Saints, -3.5, 43.5, 0.0
-Bills, Jets, -1.5, 40.5, 0.0
-Jaguars, Titans, -1.5, 39.5, 0.0
-Rams, Cardinals, -7.5, 48.5, 0.0
-Seahawks, Raiders, -2.5, 41.5, 0.0
-49ers, Cowboys, -7.5, 47.5, 0.0
-Steelers, Bengals, 2.5, 46.5, 0.0"""
+    if up_txt is not None:
+        slate_text = up_txt.read().decode("utf-8")
+    else:
+        slate_text = st.text_area(
+            "Week ahead games (edit or paste here)",
+            key="slate_text",
+            height=210,
+            placeholder="Click 'Fetch NFL games & odds' above, upload a file, or paste one game per line:\nBills, Dolphins, -6.5, 47.5, 0.0",
+        )
 
-    slate_text = up_txt.read().decode("utf-8") if up_txt is not None else st.text_area("Or paste week ahead games:", value=default_slate, height=210)
-
-    if slate_text.strip():
+    if not slate_text.strip():
+        st.info("No games loaded yet. Click **Fetch NFL games & odds** above, upload a slate file, or paste matchups into the box.")
+    else:
         parsed_games = []
         for line in slate_text.strip().splitlines():
             if not line.strip():
@@ -478,8 +760,9 @@ Steelers, Bengals, 2.5, 46.5, 0.0"""
             st.caption("Edit **T1 Injury Pts** directly below (`-6.0` = T1 backup QB, `+6.0` = T2 backup QB) to recalculate live:")
             edited_slate = st.data_editor(
                 pd.DataFrame(parsed_games),
-                use_container_width=True,
+                width="stretch",
                 hide_index=True,
+                alt="Editable NFL weekly slate with spreads, totals, and injury adjustments",
                 column_config={
                     "Team 1": st.column_config.TextColumn(disabled=True),
                     "Team 2": st.column_config.TextColumn(disabled=True),
@@ -553,7 +836,12 @@ Steelers, Bengals, 2.5, 46.5, 0.0"""
             m1.metric("Games Scanned", len(df_out))
             m2.metric("🔥 Value Spread Bets", int(df_out["Signal"].str.contains("VALUE").sum()))
             m3.metric("Top Spread EV", f"{df_out['EV @ -110'].max():+.2f}%")
-            st.dataframe(df_out, use_container_width=True, hide_index=True)
+            st.dataframe(
+                df_out,
+                width="stretch",
+                hide_index=True,
+                alt="NFL slate betting signals, model fair lines, EV, and Kelly stakes",
+            )
 
 # =====================================================================
 # MODE 2: FULL MATCHUP LAB
@@ -614,7 +902,56 @@ elif mode == "3. Feed & Lock New Results / Weekly Data":
         "and committed permanently to `nfl_live_updates.csv` in your GitHub repository (when `GITHUB_TOKEN` is set in Secrets)."
     )
 
-    tab_quick, tab_csv = st.tabs(["✍️ Quick Paste Completed Scores", "📂 Upload CSV Batch"])
+    st.session_state.setdefault("espn_scores_df", None)
+    st.session_state.setdefault("espn_scores_label", "")
+    st.session_state.setdefault("espn_scores_choice", "All completed weeks this season")
+
+    tab_espn, tab_quick, tab_csv = st.tabs(
+        ["⚡ Auto-Fetch Scores (ESPN)", "✍️ Quick Paste Completed Scores", "📂 Upload CSV Batch"]
+    )
+
+    with tab_espn:
+        score_choices = ["All completed weeks this season"] + [
+            k for k in ROUND_OPTIONS if k != "Current round (auto)"
+        ]
+        c_sc, c_btn = st.columns([2.2, 1.4], vertical_alignment="bottom")
+        with c_sc:
+            st.selectbox("Completed scores to fetch", score_choices, key="espn_scores_choice")
+        with c_btn:
+            fetch_scores_clicked = st.button(
+                "Fetch completed scores",
+                icon=":material/sync:",
+                type="primary",
+                width="stretch",
+                key="btn_fetch_scores",
+            )
+
+        if fetch_scores_clicked:
+            try:
+                df_espn_scores, lbl = fetch_espn_completed_season_scores(st.session_state["espn_scores_choice"])
+                st.session_state["espn_scores_df"] = df_espn_scores
+                st.session_state["espn_scores_label"] = lbl
+            except Exception as exc:
+                st.error(f"Could not fetch completed scores from ESPN: {exc}")
+
+        espn_scores_df = st.session_state.get("espn_scores_df")
+        espn_scores_label = st.session_state.get("espn_scores_label", "")
+        if espn_scores_df is not None:
+            if espn_scores_df.empty:
+                st.info(f"No completed games found on ESPN for {espn_scores_label}.")
+            else:
+                st.caption(f"Fetched **{len(espn_scores_df)}** completed games for **{espn_scores_label}**.")
+                st.dataframe(
+                    espn_scores_df,
+                    width="stretch",
+                    hide_index=True,
+                    alt="Completed NFL game scores fetched from ESPN",
+                )
+                if st.button("🔒 Lock Fetched Scores Into Database", type="primary", key="btn_lock_espn_scores"):
+                    _lock_and_push_live_games(
+                        espn_scores_df,
+                        f"Sync {len(espn_scores_df)} completed NFL game(s) from ESPN ({espn_scores_label})",
+                    )
 
     with tab_quick:
         st.markdown("Format: `Date (YYYY-MM-DD), Season, Week, Home Team, Home Score, Away Score, Away Team, Fav Team, Spread, O/U`")
@@ -656,7 +993,11 @@ elif mode == "3. Feed & Lock New Results / Weekly Data":
             if not REQUIRED_GAME_COLS.issubset(set(df_up.columns)):
                 st.error(f"CSV must contain columns: {REQUIRED_GAME_COLS}")
             else:
-                st.dataframe(df_up.head(10), use_container_width=True)
+                st.dataframe(
+                    df_up.head(10),
+                    width="stretch",
+                    alt="Preview of uploaded completed NFL game scores",
+                )
                 if st.button("🔒 Merge & Lock CSV Into Database", type="primary"):
                     _lock_and_push_live_games(
                         df_up,

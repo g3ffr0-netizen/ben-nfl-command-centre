@@ -11,7 +11,7 @@ Use the **Command Centre Mode** radio buttons in the left sidebar to switch betw
 
 ### 1. Week Ahead Slate Scanner (Spread + O/U + PLE)
 Your weekly bulk-scanning radar for finding value across the entire NFL round at once.
-* **How to use it:** Set **Home Team Order** (`Team 1 is Away` if pasting standard US *"Dolphins at Bills"* schedules, or `Team 1 is Home` if pasting Aussie *"Bills vs Dolphins"* schedules), paste your comma-separated slate (`Team 1, Team 2, Spread, O/U`), and run the scan.
+* **How to use it:** The current NFL round loads automatically from ESPN when you open the app. Pick any round from **NFL round to fetch** and click **Fetch NFL games & odds** to pull live matchups, spreads, and totals—or click **Clear slate** to start fresh and paste/upload your own list. Set **Home Team Order** (`Team 1 is Home` for Aussie *"Bills vs Dolphins"* schedules or `Team 1 is Away` for US *"Dolphins at Bills"* schedules).
 * **What it shows:** Compares the bookmaker's spread and Over/Under total against the model's fair line, flagging **🔥 VALUE BET** opportunities that clear your **Minimum EV Gate (%)** along with recommended dollar stakes.
 
 ### 2. Full Matchup Lab (Weather, Rest, ML, Spread, O/U)
@@ -21,7 +21,7 @@ A deep-dive simulator for single games where situational factors matter.
 
 ### 3. Feed & Lock New Results / Weekly Data
 Keeps the engine's Elo ratings and team stats up to date after each week's games finish.
-* **How to use it:** Enter completed game scores manually or upload a weekly CSV file, then click **🔒 Lock Scores & Recalculate Engine**.
+* **How to use it:** Use **⚡ Auto-Fetch Scores (ESPN)** to pull completed scores for any week (or all completed weeks this season) in one click, paste results manually, or upload a weekly CSV file—then click **🔒 Lock Fetched Scores Into Database** (or **🔒 Lock Scores & Recalculate Engine**).
 * **How it saves:** If `GITHUB_TOKEN` is configured in Streamlit Secrets, new results commit automatically to `nfl_live_updates.csv` in your GitHub repo so they survive app reboots. Otherwise, click the **Download Updated Backup** button right underneath to save a local copy.
 
 ### 4. Power Rankings, ATS & Historical Log
